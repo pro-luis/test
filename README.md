@@ -1,10 +1,8 @@
-const fs = require("fs");
+const notifier = require('node-notifier');
 
-const content = `@echo off
-echo Hello from install.cmd!
-pause
-`;
-
-fs.writeFileSync("install.cmd", content);
-
-console.log("install.cmd created.");
+notifier.notify({
+  title: 'Hello!',
+  message: 'This is a notification from Node.js.',
+  sound: true,
+  wait: false
+});
